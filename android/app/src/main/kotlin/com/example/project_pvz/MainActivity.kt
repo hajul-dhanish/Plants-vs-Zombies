@@ -1,0 +1,5 @@
+package com.example.project_pvz
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
